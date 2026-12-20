@@ -1,0 +1,5 @@
+*.bin binary
+*.BIN binary
+*.rom binary
+*.jpg binary
+SHA256SUMS text eol=lf
