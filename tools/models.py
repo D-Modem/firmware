@@ -129,22 +129,6 @@ MODELS = {
             "The ROM checksum routine (0x4A26A) passes on the combined image.",
         ],
     },
-    "zyxel/u-1496e-plus-6.13": {
-        "title": "ZyXEL U-1496E+, firmware 6.13",
-        "read": "Sydney read the two EPROMs, U24 and U25, labels \"U-1496E+ V6.13\".",
-        "hardware": [
-            "CPU: Motorola MC68HC000P16.",
-            "Two TMS320C25 DSPs. The CPU loads their programs into RAM.",
-            "ZyXEL gate arrays ZX1001 and ZX1002.",
-        ],
-        "files": {
-            "zyxel_u24_v6.13.bin": "U24, 128 KB.",
-            "zyxel_u25_v6.13.bin": "U25, 128 KB.",
-        },
-        "notes": [
-            "The data in the chips is encoded. It is the same encoding as the 5.06 beta images on the Internet Archive.",
-        ],
-    },
     "zoom/56k-lt-voice-s052099g": {
         "title": "Zoom External 56K LT Voice Faxmodem (\"56K Dualmode\"), Lucent build s052099g",
         "read": "Sydney supplied the file in 2026-11. The file name says EEPROM, but the file is the 256 KB program flash.",

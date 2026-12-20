@@ -13,7 +13,6 @@ We use these images to make the [D-Modem](https://github.com/D-Modem/D-Modem) so
 | Microcom | DeskPorte FAST+ | 4.2 | [microcom/deskporte-fast-plus-4.2](microcom/deskporte-fast-plus-4.2/) |
 | Telebit | T2500 | GF7.03 | [telebit/t2500-gf7.03](telebit/t2500-gf7.03/) |
 | Telebit | T3000 | LA3.00 | [telebit/t3000-la3.00](telebit/t3000-la3.00/) |
-| ZyXEL | U-1496E+ | 6.13 | [zyxel/u-1496e-plus-6.13](zyxel/u-1496e-plus-6.13/) |
 | Zoom | External 56K LT Voice Faxmodem | s052099g | [zoom/56k-lt-voice-s052099g](zoom/56k-lt-voice-s052099g/) |
 
 The layout, the checksum procedure and the steps to add a new dump are in [docs/collection.md](docs/collection.md). The rights in the files are in [NOTICE.md](NOTICE.md).
