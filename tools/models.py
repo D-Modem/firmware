@@ -334,4 +334,75 @@ MODELS = {
     'source': 'Source: the Osmocom retronetworking wiki, page Philips_DNG9600-12 '
               '(https://osmocom.org/projects/retronetworking/wiki/Philips_DNG9600-12).',
     'title': 'Philips DNG9600-12 Datex-L network terminal, EPROM read'},
+    'usr/courier-veverything-board-reads': {   'files': {   'australia-061-7.4.16-dsp3.0.13.bin': 'Australian board 1: supervisor 061-7.4.16 '
+                                                       '(04/30/98), DSP 3.0.13.',
+                 'australia-061-7.6.7-dsp3.1.2.bin': 'Australian board 2: supervisor 061-7.6.7 (12/02/98), '
+                                                     'DSP 3.1.2.',
+                 'c5x-onchip-rom-25mhz-2806.bin': 'TMS320C5x on-chip ROM of the 25 MHz board 2806, 8K words. '
+                                                  'The first 2K words are the same as the 20.16 MHz read in '
+                                                  '`usr/courier-veverything-c51-mask-rom`.',
+                 'us-20mhz-7.1.4-dsp2.2.1.bin': '20.16 MHz board, US/Canada, supervisor 7.1.4 (02/25/97), '
+                                                'DSP 2.2.1. No x2.',
+                 'us-20mhz-7.3.14-dsp3.0.13.bin': '20.16 MHz board, US/Canada, supervisor 7.3.14 (03/13/98), '
+                                                  'DSP 3.0.13. Read before the board was flashed again.',
+                 'us-20mhz-id-sdl-4.03d-7.4.16-dsp3.1.2.bin': 'The same 20.16 MHz board after it was flashed '
+                                                              'with ID_SDL 4.03d: supervisor 7.4.16, DSP '
+                                                              '3.1.2.',
+                 'us-25mhz-2806-7.3.14-dsp3.0.13.bin': '25 MHz board 2806, US/Canada, supervisor 7.3.14, DSP '
+                                                       '3.0.13.'},
+    'hardware': [   'Controller: 80C186 family. Flash: 512 KB at physical 0x80000 to 0xFFFFF.',
+                    'DSP: TMS320C5x (USR custom).'],
+    'source': 'Sydney read the flash over the serial port of each board with the courier-emu read tools. '
+              'Each 256-byte page was read two times and the two copies agree. The files come from `dumps/` '
+              'in the [courier-emu](https://github.com/D-Modem/courier-emu) repository, where '
+              '`manifest.json` in each folder keeps the full record.',
+    'title': 'U.S. Robotics Courier V.Everything, CPU flash reads of five boards and a C5x on-chip ROM read'},
+    'usr/courier-3453-reads': {   'files': {   '3453b-bootmodem.bin': '3453B/C board: boot-modem area, 272 KB.',
+                 '3453b-firmware-2.2.09.bin': '3453B/C board: main firmware, supervisor 2.2.09, DSP 2.0.34, '
+                                              '736 KB.',
+                 '3453c-bootmodem.bin': '3453C board: boot-modem area, 272 KB.',
+                 '3453c-dsp-mask-rom-0000-0fff.bin': '3453C DSP mask ROM, program 0x0000 to 0x0FFF (4K '
+                                                     'words, little-endian). It is different from the ROM of '
+                                                     'the older Courier.',
+                 '3453c-firmware.bin': '3453C board: main firmware, 736 KB. It is the same as a published '
+                                       'XMF image.'},
+    'source': 'Sydney read the flash of two boards over the serial port with the XMODEM read option of the '
+              'modem menu. Every block passed the CRC16 check. The DSP mask ROM was read through a DSP '
+              'monitor; two reads agree. The files come from `dumps/` in the '
+              '[courier-emu](https://github.com/D-Modem/courier-emu) repository.',
+    'title': 'U.S. Robotics Courier 56K (3453B and 3453C), firmware, boot-modem and DSP mask ROM reads'},
+    'usr/courier-3453b-2.1-2.2': {   'files': {   '3453Bv2.1.1.zip': 'Firmware 2.1.1 (XMF image and `Firmware.txt`).',
+                 '3453Bv2.2.05.zip': 'Firmware 2.2.05 (XMF image and `Firmware.txt`).'},
+    'source': 'Source: the USR3453B firmware downloads, as published. The files come from `docs/` in the '
+              '[courier-emu](https://github.com/D-Modem/courier-emu) repository.',
+    'title': 'U.S. Robotics Courier 56K (3453B), firmware 2.1.1 and 2.2.05'},
+    'usr/legacy-usrobotics-collection': {   'notes': [   'The `ID20*` and `ID25*` packages are Courier V.Everything ID_SDL 4.01 to 4.03 for the '
+                 '20.16 MHz and 25 MHz boards.',
+                 'Some packages are not from USR (for example `AFL-USR2.ZIP`, `AK3_00.RAR` and '
+                 '`ACID2000.ZIP`). They are third-party patches or tools. We did not examine all of them.',
+                 'We left out the caller ID programs (`AON*`) and `IDSDL302.ROM`. '
+                 '`usr/courier-veverything-idsdl-3.02` has that ROM.'],
+    'source': 'Source: a collection of USR update files from BBS and CD-ROM archives. The files come from '
+              '`firmware/legacy-usrobotics/` in the [courier-emu](https://github.com/D-Modem/courier-emu) '
+              'repository. The archives are as published.',
+    'title': 'U.S. Robotics update collection: ID_SDL 4.01 to 4.03, Sportster and V.90 SDL packages, and '
+             'related files'},
+    'usr/usrdl-packages': {   'source': 'Source: USR support download packages, as published. The files come from `docs/usrdl/` in the '
+              '[courier-emu](https://github.com/D-Modem/courier-emu) repository.',
+    'title': 'U.S. Robotics flash update packages (SDL and V.92 upgrade programs)'},
+    'usr/courier-i-modem': {   'hardware': ['Controller: Intel 386EX with VRTX/86.'],
+    'notes': ['Each archive has `.NAC`, `.XMP` and `.SDL` update forms.'],
+    'source': 'Source: USR download packages, as published. The files come from `docs/x2/` in the '
+              '[courier-emu](https://github.com/D-Modem/courier-emu) repository.',
+    'title': 'U.S. Robotics Courier I-modem (ISDN) firmware updates, 1.5 to 2.7'},
+    'usr/total-control-nac': {   'notes': [   'NAC means Network Application Card, a card in the Total Control chassis.',
+                 '`Qf060003.zip` and `Qr060103.zip` are Quad x2 modem cards: an 80186 controller and a '
+                 'TMS320C50 DSP for each channel.',
+                 'The `LE`, `LF`, `DP` and `LI` card images are 386-class code on VRTX32.',
+                 'We left out the PC management programs (Total Control Manager, HARM, NETServer Manager and '
+                 '`3Com Software.zip`).'],
+    'source': 'Source: USR and 3Com download packages, as published. The files come from `docs/x2/` in the '
+              '[courier-emu](https://github.com/D-Modem/courier-emu) repository. We changed spaces in file '
+              'names to underscores.',
+    'title': 'U.S. Robotics / 3Com Total Control and NETServer card firmware'},
 }

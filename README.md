@@ -27,16 +27,23 @@ We use these images to make the [D-Modem](https://github.com/D-Modem/D-Modem) so
 | [rockwell/vdi56sp](rockwell/vdi56sp/) | Rockwell VDI56SP modem: K56flex 1.12AC and V.90 2.065 firmware | public |
 | [telebit/t2500-gf7.03](telebit/t2500-gf7.03/) | Telebit T2500, firmware GF7.03 | chip read by us |
 | [telebit/t3000-la3.00](telebit/t3000-la3.00/) | Telebit T3000, firmware LA3.00 | chip read by us |
+| [usr/courier-3453-reads](usr/courier-3453-reads/) | U.S. Robotics Courier 56K (3453B and 3453C), firmware, boot-modem and DSP mask ROM reads | chip read by us |
+| [usr/courier-3453b-2.1-2.2](usr/courier-3453b-2.1-2.2/) | U.S. Robotics Courier 56K (3453B), firmware 2.1.1 and 2.2.05 | public |
 | [usr/courier-3453c-2.3](usr/courier-3453c-2.3/) | U.S. Robotics Courier V.Everything 56K (USR3453C), firmware 2.3.12 to 2.3.33 | public |
 | [usr/courier-dual-standard-sup0305](usr/courier-dual-standard-sup0305/) | U.S. Robotics Courier HST Dual Standard, SUP0305 and DSP0529 | public |
 | [usr/courier-hst-v32-u15-1990](usr/courier-hst-v32-u15-1990/) | U.S. Robotics Courier 14400 HST / V.32, ROM U15 (1990) | public |
+| [usr/courier-i-modem](usr/courier-i-modem/) | U.S. Robotics Courier I-modem (ISDN) firmware updates, 1.5 to 2.7 | public |
+| [usr/courier-veverything-board-reads](usr/courier-veverything-board-reads/) | U.S. Robotics Courier V.Everything, CPU flash reads of five boards and a C5x on-chip ROM read | chip read by us |
 | [usr/courier-veverything-c51-mask-rom](usr/courier-veverything-c51-mask-rom/) | U.S. Robotics Courier V.Everything (20.16 MHz board), TMS320C51 mask ROM | public |
 | [usr/courier-veverything-idsdl-3.02](usr/courier-veverything-idsdl-3.02/) | U.S. Robotics Courier V.Everything, ID_SDL 3.02 flash image | public |
 | [usr/courier-veverything-sv20](usr/courier-veverything-sv20/) | U.S. Robotics Courier V.Everything, supervisor SV20 updates, 1996 to 1998 | public |
+| [usr/legacy-usrobotics-collection](usr/legacy-usrobotics-collection/) | U.S. Robotics update collection: ID_SDL 4.01 to 4.03, Sportster and V.90 SDL packages, and related files | public |
 | [usr/sportster-5686-v92](usr/sportster-5686-v92/) | U.S. Robotics 56K Faxmodem 5686 (V.92), firmware 5.4.76 and 5.4.79 | public |
 | [usr/sportster-56k-updates](usr/sportster-56k-updates/) | U.S. Robotics Sportster 33.6 and 56K flash updates, 1996 to 1999 | public |
+| [usr/total-control-nac](usr/total-control-nac/) | U.S. Robotics / 3Com Total Control and NETServer card firmware | public |
 | [usr/usr5637-usrflash-1.2.19](usr/usr5637-usrflash-1.2.19/) | U.S. Robotics USR5637 USB V.92 modem, USRFlash 1.2.19 for Linux | public |
 | [usr/usr5637-usrflash-1.2.23](usr/usr5637-usrflash-1.2.23/) | U.S. Robotics USR5637 USB V.92 modem, firmware from USRFlash 1.2.23 | public |
+| [usr/usrdl-packages](usr/usrdl-packages/) | U.S. Robotics flash update packages (SDL and V.92 upgrade programs) | public |
 | [zoom/56k-lt-voice-s052099g](zoom/56k-lt-voice-s052099g/) | Zoom External 56K LT Voice Faxmodem ("56K Dualmode"), Lucent build s052099g | chip read by us |
 | [zyxel/elite-2864-1995](zyxel/elite-2864-1995/) | ZyXEL Elite 2864 firmware 0.03 to 1.10 and 2864I 2.00 | public |
 | [zyxel/elite-2864i-1.11-europe](zyxel/elite-2864i-1.11-europe/) | ZyXEL Elite 2864I firmware 1.11, Europe (10/1995) | public |
