@@ -1,6 +1,6 @@
 # ZyXEL U-1496E+, firmware 6.13
 
-Source: an EPROM pair (U24, U25) and photos, downloaded from a website.
+Source: an EPROM pair (U24, U25), from the Osmocom retronetworking wiki, page Zyxel_U-1496EG (https://osmocom.org/projects/retronetworking/wiki/Zyxel_U-1496EG). The SHA-256 sums agree with the wiki attachments.
 
 ## Files
 

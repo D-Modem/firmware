@@ -24,7 +24,7 @@ We use these images to make the [D-Modem](https://github.com/D-Modem/D-Modem) so
 | [telebit/t3000-la3.00](telebit/t3000-la3.00/) | Telebit T3000, firmware LA3.00 | chip read by us |
 | [usr/courier-3453c-2.3](usr/courier-3453c-2.3/) | U.S. Robotics Courier V.Everything 56K (USR3453C), firmware 2.3.12 to 2.3.33 | public |
 | [usr/courier-dual-standard-sup0305](usr/courier-dual-standard-sup0305/) | U.S. Robotics Courier HST Dual Standard, SUP0305 and DSP0529 | public |
-| [usr/courier-hst-v32-u15-1990](usr/courier-hst-v32-u15-1990/) | U.S. Robotics Courier 14400 HST / V.32, ROM U15 (1990) | not recorded |
+| [usr/courier-hst-v32-u15-1990](usr/courier-hst-v32-u15-1990/) | U.S. Robotics Courier 14400 HST / V.32, ROM U15 (1990) | public |
 | [usr/courier-veverything-c51-mask-rom](usr/courier-veverything-c51-mask-rom/) | U.S. Robotics Courier V.Everything (20.16 MHz board), TMS320C51 mask ROM | public |
 | [usr/courier-veverything-idsdl-3.02](usr/courier-veverything-idsdl-3.02/) | U.S. Robotics Courier V.Everything, ID_SDL 3.02 flash image | public |
 | [usr/courier-veverything-sv20](usr/courier-veverything-sv20/) | U.S. Robotics Courier V.Everything, supervisor SV20 updates, 1996 to 1998 | public |
