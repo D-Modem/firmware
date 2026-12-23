@@ -286,4 +286,52 @@ MODELS = {
                  'e2864i.rln': 'Release note.',
                  '2864i.mnu': 'Manual.'},
     'notes': ['`extracted/` has the DSP programs that the 68000 loads.']},
+    'elsa/microlink-isdn-tl-v34': {   'files': {   'elsa_ml_isdn_tl_v34.bin': '256 KB. It has the MicroLink ISDN boot monitor, (c) 1992-98 '
+                                            'ELSA AG.'},
+    'source': 'Source: the Osmocom retronetworking wiki, page ELSA_Microlink_ISDNTL_V34 '
+              '(https://osmocom.org/projects/retronetworking/wiki/ELSA_Microlink_ISDNTL_V34).',
+    'title': 'ELSA MicroLink ISDN/TL V.34, firmware ROM'},
+    'elsa/microlink-336-pcqv-1.23': {   'files': {'elsa_ml_336_pcqv_v1_23.bin': '128 KB.'},
+    'hardware': ['Rockwell data pump. The ROM has Rockwell and ELSA copyright text.'],
+    'source': 'Source: the Osmocom retronetworking wiki, page ELSA_Microlink_ISDNTL_V34 '
+              '(https://osmocom.org/projects/retronetworking/wiki/ELSA_Microlink_ISDNTL_V34).',
+    'title': 'ELSA MicroLink 33.6 PCQV, firmware 1.23'},
+    'elsa/microlink-56k-basic-1.04': {   'files': {   '56kbasfw-v1.04.zip': 'As published: the firmware `Mlinet.upx`, `flash.bin`, German release '
+                                       'notes (`Liesmich.txt`) and `FILE_ID.DIZ`.'},
+    'source': 'Source: the Osmocom retronetworking wiki, page ELSA_MicroLink_56k_basic '
+              '(https://osmocom.org/projects/retronetworking/wiki/ELSA_MicroLink_56k_basic).',
+    'title': 'ELSA MicroLink 56k basic, firmware 1.04 (06/1999)'},
+    'motorola/uds-v3242i': {   'files': {   'motorola_uds_v3242i_376601_1_AT27C512R.bin': 'Part 376601-1, AT27C512R, 64 KB.',
+                 'motorola_uds_v3242i_376611_1_AM27C010.bin': 'Part 376611-1, AM27C010, 128 KB.'},
+    'source': 'Source: the Osmocom retronetworking wiki, page Motorola_V3242i '
+              '(https://osmocom.org/projects/retronetworking/wiki/Motorola_V3242i).',
+    'title': 'Motorola UDS V.3242i, EPROM reads'},
+    'zyxel/omni-56k': {   'files': {   'o56k_V1.10_Standard.zip': 'Firmware 1.10 (12/2001) and its release note.',
+                 'o56k_V2.02_Standard.zip': 'Firmware 2.02 (12/2002) and its release note.'},
+    'source': 'Source: the Osmocom retronetworking wiki, page Zyxel_Omni_56k '
+              '(https://osmocom.org/projects/retronetworking/wiki/Zyxel_Omni_56k).',
+    'title': 'ZyXEL Omni 56K, firmware 1.10 and 2.02 (standard)'},
+    'zyxel/omni-56k-usb': {   'files': {   'Omni_56K_2.zip': 'Reference manual and user guide (PDF).',
+                 'Omni_56K_USB_1.00.zip': 'Firmware 1.00 (10/2000), flash tool and release note.',
+                 'Omni_56K_USB_1.01.zip': 'Firmware 1.01 (12/2000), flash tool and release note.',
+                 'Omni_56K_USB_1.02.zip': 'Firmware 1.02 (12/2001), flash tool and release note.',
+                 'Omni_56K_USB_1.03.zip': 'Firmware 1.03 (04/2003) and release note.'},
+    'source': 'Source: the Osmocom retronetworking wiki, page Zyxel_Omni_56k_USB '
+              '(https://osmocom.org/projects/retronetworking/wiki/Zyxel_Omni_56k_USB). The manuals are from '
+              'the page Zyxel_Omni_56k.',
+    'title': 'ZyXEL Omni 56K USB, firmware 1.00 to 1.03'},
+    'usr/usr5637-usrflash-1.2.19': {   'files': {   'USR5637_Linux_USRFlash_1.2.19.zip': 'As published (05/2010): the flash tool `mdmflash`, '
+                                                      'the loader `ocmfldr.hex` and the firmware '
+                                                      '`modem_ei.hex`.'},
+    'hardware': ['Conexant single-chip modem with an ARM controller. The DSP code is downloaded.'],
+    'source': 'Source: the Osmocom retronetworking wiki, page US_Robotics_USB_56K_Faxmodem '
+              '(https://osmocom.org/projects/retronetworking/wiki/US_Robotics_USB_56K_Faxmodem).',
+    'title': 'U.S. Robotics USR5637 USB V.92 modem, USRFlash 1.2.19 for Linux'},
+    'philips/dng9600-12': {   'files': {   'philips_dng9600-12_DNAE_1853359_G2_B1_GI27C64.bin': 'Label DNAE 1853359 G2 B1, GI 27C64, 8 '
+                                                                      'KB.'},
+    'notes': [   'This is a Datex-L (circuit-switched data network) terminal, not a dial-up modem. We keep '
+                 'it for reference.'],
+    'source': 'Source: the Osmocom retronetworking wiki, page Philips_DNG9600-12 '
+              '(https://osmocom.org/projects/retronetworking/wiki/Philips_DNG9600-12).',
+    'title': 'Philips DNG9600-12 Datex-L network terminal, EPROM read'},
 }

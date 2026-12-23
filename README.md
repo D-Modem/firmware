@@ -10,6 +10,9 @@ We use these images to make the [D-Modem](https://github.com/D-Modem/D-Modem) so
 | [3com/megahertz-pc-cards](3com/megahertz-pc-cards/) | 3Com / Megahertz XJ5560, CC5560 and 3CXM556 PC Card modems, flash updates | public |
 | [apex/mobile-plus-cellular](apex/mobile-plus-cellular/) | Apex Data Mobile Plus V.32bis and V.34 cellular modems, firmware images | public |
 | [conexant/hcf-dsp-code](conexant/hcf-dsp-code/) | Rockwell / Conexant HCF modem DSP code from drivers | public |
+| [elsa/microlink-336-pcqv-1.23](elsa/microlink-336-pcqv-1.23/) | ELSA MicroLink 33.6 PCQV, firmware 1.23 | public |
+| [elsa/microlink-56k-basic-1.04](elsa/microlink-56k-basic-1.04/) | ELSA MicroLink 56k basic, firmware 1.04 (06/1999) | public |
+| [elsa/microlink-isdn-tl-v34](elsa/microlink-isdn-tl-v34/) | ELSA MicroLink ISDN/TL V.34, firmware ROM | public |
 | [hayes/ultra-14400-1.3](hayes/ultra-14400-1.3/) | Hayes V-series ULTRA Smartmodem 14400 (2001US), firmware 1.3 | chip read by us |
 | [hayes/vseries-9600-1.4](hayes/vseries-9600-1.4/) | Hayes V-series Smartmodem 9600 (1000US), firmware 1.4 | chip read by us |
 | [ibm/pcc-33.6-cellular](ibm/pcc-33.6-cellular/) | IBM PC Card 33.6 Data/Fax cellular modem, flash update | public |
@@ -19,6 +22,8 @@ We use these images to make the [D-Modem](https://github.com/D-Modem/D-Modem) so
 | [microcom/deskporte-fast-plus-4.2](microcom/deskporte-fast-plus-4.2/) | Microcom DeskPorte FAST+ (28.8), firmware rev 4.2 | chip read by us |
 | [microcom/isporte-4000](microcom/isporte-4000/) | Microcom 4000 Series (ISPorte) quad and octal modem code, 1995 to 1998 | public |
 | [microcom/qx-12k-1.3](microcom/qx-12k-1.3/) | Microcom QX/12K (MNP Class 7), firmware rev 1.3 | chip read by us |
+| [motorola/uds-v3242i](motorola/uds-v3242i/) | Motorola UDS V.3242i, EPROM reads | public |
+| [philips/dng9600-12](philips/dng9600-12/) | Philips DNG9600-12 Datex-L network terminal, EPROM read | public |
 | [rockwell/vdi56sp](rockwell/vdi56sp/) | Rockwell VDI56SP modem: K56flex 1.12AC and V.90 2.065 firmware | public |
 | [telebit/t2500-gf7.03](telebit/t2500-gf7.03/) | Telebit T2500, firmware GF7.03 | chip read by us |
 | [telebit/t3000-la3.00](telebit/t3000-la3.00/) | Telebit T3000, firmware LA3.00 | chip read by us |
@@ -30,12 +35,15 @@ We use these images to make the [D-Modem](https://github.com/D-Modem/D-Modem) so
 | [usr/courier-veverything-sv20](usr/courier-veverything-sv20/) | U.S. Robotics Courier V.Everything, supervisor SV20 updates, 1996 to 1998 | public |
 | [usr/sportster-5686-v92](usr/sportster-5686-v92/) | U.S. Robotics 56K Faxmodem 5686 (V.92), firmware 5.4.76 and 5.4.79 | public |
 | [usr/sportster-56k-updates](usr/sportster-56k-updates/) | U.S. Robotics Sportster 33.6 and 56K flash updates, 1996 to 1999 | public |
+| [usr/usr5637-usrflash-1.2.19](usr/usr5637-usrflash-1.2.19/) | U.S. Robotics USR5637 USB V.92 modem, USRFlash 1.2.19 for Linux | public |
 | [usr/usr5637-usrflash-1.2.23](usr/usr5637-usrflash-1.2.23/) | U.S. Robotics USR5637 USB V.92 modem, firmware from USRFlash 1.2.23 | public |
 | [zoom/56k-lt-voice-s052099g](zoom/56k-lt-voice-s052099g/) | Zoom External 56K LT Voice Faxmodem ("56K Dualmode"), Lucent build s052099g | chip read by us |
 | [zyxel/elite-2864-1995](zyxel/elite-2864-1995/) | ZyXEL Elite 2864 firmware 0.03 to 1.10 and 2864I 2.00 | public |
 | [zyxel/elite-2864i-1.11-europe](zyxel/elite-2864i-1.11-europe/) | ZyXEL Elite 2864I firmware 1.11, Europe (10/1995) | public |
 | [zyxel/elite-2864i-v90](zyxel/elite-2864i-v90/) | ZyXEL Elite 2864I V.90 client (APCM) and server (DPCM) firmware, 1999 | public |
 | [zyxel/ftp-zyxel-2014](zyxel/ftp-zyxel-2014/) | ZyXEL Elite 2864, 2864I, 2864L, U-336 and Omni 288S official firmware | public |
+| [zyxel/omni-56k](zyxel/omni-56k/) | ZyXEL Omni 56K, firmware 1.10 and 2.02 (standard) | public |
+| [zyxel/omni-56k-usb](zyxel/omni-56k-usb/) | ZyXEL Omni 56K USB, firmware 1.00 to 1.03 | public |
 | [zyxel/u-1496e-6.15-and-s-plus-5.06b](zyxel/u-1496e-6.15-and-s-plus-5.06b/) | ZyXEL U-1496E 6.15 M and U-1496 S+ 5.06 beta | public |
 | [zyxel/u-1496e-plus-6.13](zyxel/u-1496e-plus-6.13/) | ZyXEL U-1496E+, firmware 6.13 | public |
 <!-- index:end -->
