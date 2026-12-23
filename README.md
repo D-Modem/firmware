@@ -29,6 +29,7 @@ We use these images to make the [D-Modem](https://github.com/D-Modem/D-Modem) so
 | [telebit/t3000-la3.00](telebit/t3000-la3.00/) | Telebit T3000, firmware LA3.00 | chip read by us |
 | [usr/courier-3453-reads](usr/courier-3453-reads/) | U.S. Robotics Courier 56K (3453B and 3453C), firmware, boot-modem and DSP mask ROM reads | chip read by us |
 | [usr/courier-3453b-2.1-2.2](usr/courier-3453b-2.1-2.2/) | U.S. Robotics Courier 56K (3453B), firmware 2.1.1 and 2.2.05 | public |
+| [usr/courier-3453b-dsp-mask-rom](usr/courier-3453b-dsp-mask-rom/) | U.S. Robotics Courier 56K (3453B, 25.8048 MHz board), DSP mask ROM | chip read by us |
 | [usr/courier-3453c-2.3](usr/courier-3453c-2.3/) | U.S. Robotics Courier V.Everything 56K (USR3453C), firmware 2.3.12 to 2.3.33 | public |
 | [usr/courier-dual-standard-sup0305](usr/courier-dual-standard-sup0305/) | U.S. Robotics Courier HST Dual Standard, SUP0305 and DSP0529 | public |
 | [usr/courier-hst-v32-u15-1990](usr/courier-hst-v32-u15-1990/) | U.S. Robotics Courier 14400 HST / V.32, ROM U15 (1990) | public |

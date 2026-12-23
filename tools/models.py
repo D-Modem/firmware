@@ -376,6 +376,22 @@ MODELS = {
     'source': 'Source: the USR3453B firmware downloads, as published. The files come from `docs/` in the '
               '[courier-emu](https://github.com/D-Modem/courier-emu) repository.',
     'title': 'U.S. Robotics Courier 56K (3453B), firmware 2.1.1 and 2.2.05'},
+    'usr/courier-3453b-dsp-mask-rom': {   'title': 'U.S. Robotics Courier 56K (3453B, 25.8048 MHz board), DSP mask ROM',
+    'source': 'Source: the on-chip ROM of the DSP of a 3453B board, read by us from a working modem '
+              '(supervisor and DSP 2.1.1). The read used the DTE serial port only. The supervisor commands '
+              'ATGO and ATGI loaded a reader of 32 words into the DSP program RAM. The reader read each word of '
+              'program 0x0000 to 0x1FFF with TBLR while MP/MC was 0. We read all 8192 words two times, and '
+              'the two reads agree. After the read, the original DSP words were put back. Nothing was written '
+              'to the flash.',
+    'hardware': [   'Controller: 80C186EB, 25.8048 MHz.',
+                    'DSP: TMS320C5x (C51 class), 8K words of mask ROM at program 0x0000.',
+                    'DAA: Si3034.'],
+    'notes': [   'Each call target below 0x8000 in firmware 2.1.1 (`usr/courier-3453b-2.1-2.2`) is the start '
+                 'of an instruction in this ROM.',
+                 'It is different from the ROM of the 3453C (`usr/courier-3453-reads`) and from the ROM of the '
+                 '20.16 MHz Courier V.Everything (`usr/courier-veverything-c51-mask-rom`).'],
+    'files': {   '3453b-dsp-mask-rom-0000-1fff.bin': '3453B DSP mask ROM, program 0x0000 to 0x1FFF (8K words, '
+                                                     'little-endian).'}},
     'usr/legacy-usrobotics-collection': {   'notes': [   'The `ID20*` and `ID25*` packages are Courier V.Everything ID_SDL 4.01 to 4.03 for the '
                  '20.16 MHz and 25 MHz boards.',
                  'Some packages are not from USR (for example `AFL-USR2.ZIP`, `AK3_00.RAR` and '
