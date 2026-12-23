@@ -1,0 +1,41 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2026 D-Modem Authors
+# Check the SHA256SUMS of the modem folders.  A pull request checks only
+# the folders that it changes.  A push to main checks all folders.
+name: Verify checksums
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Find the folders to check
+        id: scope
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ "$EVENT" = pull_request ]; then
+            dirs=$(git diff --name-only "$BASE" HEAD | awk -F/ 'NF>=3 {print $1"/"$2}' | sort -u | while read -r d; do [ -d "$d" ] && echo "$d"; done | tr '\n' ' ')
+            tools=$(git diff --name-only "$BASE" HEAD | grep -c '^tools/' || true)
+            if [ "$tools" -gt 0 ]; then dirs=""; echo "all=true" >> "$GITHUB_OUTPUT"; fi
+          else
+            dirs=""; echo "all=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "dirs=$dirs" >> "$GITHUB_OUTPUT"
+      - name: Check
+        if: steps.scope.outputs.all == 'true' || steps.scope.outputs.dirs != ''
+        env:
+          DIRS: ${{ steps.scope.outputs.dirs }}
+        run: python3 tools/verify.py $DIRS

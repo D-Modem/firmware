@@ -1,0 +1,76 @@
+Compaq Microcom 4000 Series Remote Access Concentrators     (formerly 4000_series)
+==============================================================================
+4000idx.txt   02/19/98 RA
+ftp.microcom.com pub/4000_series/
+   
+   **  .exe files are self-extracting archive files     **             
+   **  .doc files are in Microsoft Word(tm) format      **
+   **  Some beta files are password-protected archives. **
+          (Contact Customer Service for access)
+
+
+pub/4000_series/software
+------------------------------------------------------------------------------
+portwtch.exe   PorteWATCH v1.0 for Windows95 only                   
+prtwtch2.exe   PorteWATCH v2.0 for Windows95/NT40                   
+prtwtch3.exe   PorteWATCH v3.0 adds IP access and PRI card support  
+prtwtch4.exe   4000 Series Manager is now a Compaq release               [Current]
+
+
+pub/4000_series/firmware------------------------------------------------------------------------------
+            
+                                                                    
+b1010.isp      4000_series Quad Modem Boot Code Rev 1.0.10               [Current]
+               
+m3111.isp      4000_series Quad Modem Main Code Rev 3.1.11/85            [Current]
+               Supports Analog and Digital operation
+               United States and Canada			
+
+b205.isp       4000_series Octal Modem Boot Code Rev 2.0.5               [Current]
+
+m4111.isp      4000_series Octal Modem Main Code Rev 4.1.11/85           [Current]
+               Supports Digital Only and K56Flex
+               United States and Canada
+
+B178.pri       4000_series T1\PRI Combo card that supports Dual          [Current]
+               Channelized T1 operation as well as Dual Pri
+               Boot Code Rev 1.7.8
+
+M178.pri       4000_series T1\PRI Combo card that supports Dual          [Current]
+               Channelized T1 operation as well as Dual Pri
+               Main Code Rev 1.7.8
+               
+b104t1.zip     4000_series Dual Channelized T1 Boot Code Rev 1.0.4       [Current]
+
+m104t1.zip     4000_series Dual Channelized T1 Main Code Rev 1.0.4       [Current]
+
+b160.pri       4000_series PRI card Boot Code Rev 1.6                    [Current]
+
+m160.pri       4000_series PRI card Main Code Rev 1.6                    [Current]
+
+b109.isp       4000_series Quad Modem Boot Code Rev 1.0                  [Obsolete]
+
+m317.isp       4000_series Quad Modem Main Code rev 3.1.7/85             [Obsolete] 
+               United States and Canada
+               Supports Analog and Digital operation
+
+b204.isp       4000_series Octal Modem Boot Code Rev 2.0.4               [Obsolete]
+
+m4110.isp      4000_series Octal Modem Main Code Rev 4.1.10/85           [Obsolete]
+               United States and Canada 
+
+
+pub/4000_series/documentation------------------------------------------------------------------------------
+ispcable.doc   4000_series Serial Cabling document 11/26/96   
+
+ttpptp.doc     Document detailing the configuration changes requrired on
+               Microsoft NT40 Server(tm) to support PPTP VPNs
+
+
+pub/4000_series/scripts------------------------------------------------------------------------------
+modem.inf      WindowsNT(tm) 3.51 RAS driver
+               Can also be used for NT40  Refer to  Article# Q150808 at the
+               Microsoft KnowledgeBase(tm) for instructions. Some Registry
+               editing is required.
+
+ispnt40.zip   Windows NT40 Unimodem Driver for the 4000_series Modems               
