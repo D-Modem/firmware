@@ -76,7 +76,7 @@ def write_index():
     rows = ["| Folder | Firmware | Source |", "|---|---|---|"]
     for rel, meta in sorted(MODELS.items()):
         own = "chip read by us" if "Sydney read" in meta["source"] or "Sydney removed" in meta["source"] \
-            or "Sydney supplied" in meta["source"] else "public"
+            or "Sydney supplied" in meta["source"] or "read by us" in meta["source"] else "public"
         if "not recorded" in meta["source"]:
             own = "not recorded"
         rows.append(f"| [{rel}]({rel}/) | {meta['title']} | {own} |")
