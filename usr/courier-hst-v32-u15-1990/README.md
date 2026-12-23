@@ -1,6 +1,6 @@
 # U.S. Robotics Courier 14400 HST / V.32, ROM U15 (1990)
 
-Source: not recorded. The file was uploaded to the project on 2026-11-05.
+Source: the Osmocom retronetworking wiki, page US_Robotics_Courier_HST (https://osmocom.org/projects/retronetworking/wiki/US_Robotics_Courier_HST). The SHA-256 sum agrees with the wiki attachment.
 
 ## Hardware
 

@@ -192,7 +192,7 @@ MODELS = {
                  'courier-dual-DSP0529-tms320c25-words-be.bin': 'HI and LO interleaved: big-endian 16-bit '
                                                                 'words. Use this file for disassembly.'}},
     'usr/courier-hst-v32-u15-1990': {   'title': 'U.S. Robotics Courier 14400 HST / V.32, ROM U15 (1990)',
-    'source': 'Source: not recorded. The file was uploaded to the project on 2026-11-05.',
+    'source': 'Source: the Osmocom retronetworking wiki, page US_Robotics_Courier_HST (https://osmocom.org/projects/retronetworking/wiki/US_Robotics_Courier_HST). The SHA-256 sum agrees with the wiki attachment.',
     'hardware': [   'Credits in the image: INT80188 (controller), TMS32025 (DSP), SIG80451 (I/O processor), '
                     'R9696DP (Rockwell data pump).'],
     'files': {'courier-hst-v32-u15-1990-80188.bin': '27C512, 64 KB, dated 06/04/90.'}},
@@ -254,7 +254,7 @@ MODELS = {
     'notes': [   'CTL files are for the 65C02-family controller. SPX files are for the signal processor.',
                  'The number in a file name is the offset of the image in its source file.']},
     'zyxel/u-1496e-plus-6.13': {   'title': 'ZyXEL U-1496E+, firmware 6.13',
-    'source': 'Source: an EPROM pair (U24, U25) and photos, downloaded from a website.',
+    'source': 'Source: an EPROM pair (U24, U25), from the Osmocom retronetworking wiki, page Zyxel_U-1496EG (https://osmocom.org/projects/retronetworking/wiki/Zyxel_U-1496EG). The SHA-256 sums agree with the wiki attachments.',
     'files': {   'zyxel_u24_v6.13.bin': 'U24, 128 KB.',
                  'zyxel_u25_v6.13.bin': 'U25, 128 KB.',
                  'u1496e-6.13.bin': 'U24 and U25 decoded into one 68000 image.'}},
