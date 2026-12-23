@@ -338,6 +338,7 @@ MODELS = {
                                                        '(04/30/98), DSP 3.0.13.',
                  'australia-061-7.6.7-dsp3.1.2.bin': 'Australian board 2: supervisor 061-7.6.7 (12/02/98), '
                                                      'DSP 3.1.2.',
+                 'courier-veverything-command-reference-494-01.pdf': '3Com Courier V.Everything Modem Command Reference, part 1.024.2129-01 (June 2000). We took it from `494-01.zip` in courier-emu.',
                  'c5x-onchip-rom-25mhz-2806.bin': 'TMS320C5x on-chip ROM of the 25 MHz board 2806, 8K words. '
                                                   'The first 2K words are the same as the 20.16 MHz read in '
                                                   '`usr/courier-veverything-c51-mask-rom`.',
