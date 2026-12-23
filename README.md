@@ -1,18 +1,43 @@
 # D-Modem firmware
 
-This repository keeps firmware that we read from the ROM, EPROM and flash chips of vintage modems. Each folder has the raw chip reads, the images that are ready for disassembly, photos of the board, and SHA-256 checksums.
+This repository keeps the firmware of vintage modems in one place. Some images are chip reads that we made. The other images come from public update files. Each folder has the images, the original update files where we have them, a README and SHA-256 checksums.
 
 We use these images to make the [D-Modem](https://github.com/D-Modem/D-Modem) soft modem interoperate with old modems, and to keep the firmware available for preservation.
 
-| Maker | Modem | Firmware | Folder |
-|---|---|---|---|
-| Hayes | V-series ULTRA Smartmodem 14400 | 1.3 | [hayes/ultra-14400-1.3](hayes/ultra-14400-1.3/) |
-| Hayes | V-series Smartmodem 9600 | 1.4 | [hayes/vseries-9600-1.4](hayes/vseries-9600-1.4/) |
-| Microcom | AX/9624c | 1.6 | [microcom/ax-9624c-1.6](microcom/ax-9624c-1.6/) |
-| Microcom | QX/12K | 1.3 | [microcom/qx-12k-1.3](microcom/qx-12k-1.3/) |
-| Microcom | DeskPorte FAST+ | 4.2 | [microcom/deskporte-fast-plus-4.2](microcom/deskporte-fast-plus-4.2/) |
-| Telebit | T2500 | GF7.03 | [telebit/t2500-gf7.03](telebit/t2500-gf7.03/) |
-| Telebit | T3000 | LA3.00 | [telebit/t3000-la3.00](telebit/t3000-la3.00/) |
-| Zoom | External 56K LT Voice Faxmodem | s052099g | [zoom/56k-lt-voice-s052099g](zoom/56k-lt-voice-s052099g/) |
+<!-- index:start -->
+| Folder | Firmware | Source |
+|---|---|---|
+| [3com/megahertz-pc-cards](3com/megahertz-pc-cards/) | 3Com / Megahertz XJ5560, CC5560 and 3CXM556 PC Card modems, flash updates | public |
+| [apex/mobile-plus-cellular](apex/mobile-plus-cellular/) | Apex Data Mobile Plus V.32bis and V.34 cellular modems, firmware images | public |
+| [conexant/hcf-dsp-code](conexant/hcf-dsp-code/) | Rockwell / Conexant HCF modem DSP code from drivers | public |
+| [hayes/ultra-14400-1.3](hayes/ultra-14400-1.3/) | Hayes V-series ULTRA Smartmodem 14400 (2001US), firmware 1.3 | chip read by us |
+| [hayes/vseries-9600-1.4](hayes/vseries-9600-1.4/) | Hayes V-series Smartmodem 9600 (1000US), firmware 1.4 | chip read by us |
+| [ibm/pcc-33.6-cellular](ibm/pcc-33.6-cellular/) | IBM PC Card 33.6 Data/Fax cellular modem, flash update | public |
+| [microcom/ax-9624c-1.6](microcom/ax-9624c-1.6/) | Microcom AX/9624c, firmware rev 1.6 | chip read by us |
+| [microcom/deskporte-28.8p-travelcard-fast](microcom/deskporte-28.8p-travelcard-fast/) | Microcom DeskPorte 28.8P and TravelCard FAST firmware | public |
+| [microcom/deskporte-33.6s](microcom/deskporte-33.6s/) | Microcom DeskPorte 33.6S firmware 2.3 (Rockwell) | public |
+| [microcom/deskporte-fast-plus-4.2](microcom/deskporte-fast-plus-4.2/) | Microcom DeskPorte FAST+ (28.8), firmware rev 4.2 | chip read by us |
+| [microcom/isporte-4000](microcom/isporte-4000/) | Microcom 4000 Series (ISPorte) quad and octal modem code, 1995 to 1998 | public |
+| [microcom/qx-12k-1.3](microcom/qx-12k-1.3/) | Microcom QX/12K (MNP Class 7), firmware rev 1.3 | chip read by us |
+| [rockwell/vdi56sp](rockwell/vdi56sp/) | Rockwell VDI56SP modem: K56flex 1.12AC and V.90 2.065 firmware | public |
+| [telebit/t2500-gf7.03](telebit/t2500-gf7.03/) | Telebit T2500, firmware GF7.03 | chip read by us |
+| [telebit/t3000-la3.00](telebit/t3000-la3.00/) | Telebit T3000, firmware LA3.00 | chip read by us |
+| [usr/courier-3453c-2.3](usr/courier-3453c-2.3/) | U.S. Robotics Courier V.Everything 56K (USR3453C), firmware 2.3.12 to 2.3.33 | public |
+| [usr/courier-dual-standard-sup0305](usr/courier-dual-standard-sup0305/) | U.S. Robotics Courier HST Dual Standard, SUP0305 and DSP0529 | public |
+| [usr/courier-hst-v32-u15-1990](usr/courier-hst-v32-u15-1990/) | U.S. Robotics Courier 14400 HST / V.32, ROM U15 (1990) | not recorded |
+| [usr/courier-veverything-c51-mask-rom](usr/courier-veverything-c51-mask-rom/) | U.S. Robotics Courier V.Everything (20.16 MHz board), TMS320C51 mask ROM | public |
+| [usr/courier-veverything-idsdl-3.02](usr/courier-veverything-idsdl-3.02/) | U.S. Robotics Courier V.Everything, ID_SDL 3.02 flash image | public |
+| [usr/courier-veverything-sv20](usr/courier-veverything-sv20/) | U.S. Robotics Courier V.Everything, supervisor SV20 updates, 1996 to 1998 | public |
+| [usr/sportster-5686-v92](usr/sportster-5686-v92/) | U.S. Robotics 56K Faxmodem 5686 (V.92), firmware 5.4.76 and 5.4.79 | public |
+| [usr/sportster-56k-updates](usr/sportster-56k-updates/) | U.S. Robotics Sportster 33.6 and 56K flash updates, 1996 to 1999 | public |
+| [usr/usr5637-usrflash-1.2.23](usr/usr5637-usrflash-1.2.23/) | U.S. Robotics USR5637 USB V.92 modem, firmware from USRFlash 1.2.23 | public |
+| [zoom/56k-lt-voice-s052099g](zoom/56k-lt-voice-s052099g/) | Zoom External 56K LT Voice Faxmodem ("56K Dualmode"), Lucent build s052099g | chip read by us |
+| [zyxel/elite-2864-1995](zyxel/elite-2864-1995/) | ZyXEL Elite 2864 firmware 0.03 to 1.10 and 2864I 2.00 | public |
+| [zyxel/elite-2864i-1.11-europe](zyxel/elite-2864i-1.11-europe/) | ZyXEL Elite 2864I firmware 1.11, Europe (10/1995) | public |
+| [zyxel/elite-2864i-v90](zyxel/elite-2864i-v90/) | ZyXEL Elite 2864I V.90 client (APCM) and server (DPCM) firmware, 1999 | public |
+| [zyxel/ftp-zyxel-2014](zyxel/ftp-zyxel-2014/) | ZyXEL Elite 2864, 2864I, 2864L, U-336 and Omni 288S official firmware | public |
+| [zyxel/u-1496e-6.15-and-s-plus-5.06b](zyxel/u-1496e-6.15-and-s-plus-5.06b/) | ZyXEL U-1496E 6.15 M and U-1496 S+ 5.06 beta | public |
+| [zyxel/u-1496e-plus-6.13](zyxel/u-1496e-plus-6.13/) | ZyXEL U-1496E+, firmware 6.13 | public |
+<!-- index:end -->
 
 The layout, the checksum procedure and the steps to add a new dump are in [docs/collection.md](docs/collection.md). The rights in the files are in [NOTICE.md](NOTICE.md).

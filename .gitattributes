@@ -3,3 +3,11 @@
 *.rom binary
 *.jpg binary
 SHA256SUMS text eol=lf
+*.zip binary
+*.ZIP binary
+*.exe binary
+*.EXE binary
+*.sit binary
+*.dram binary
+*.XMD binary
+*.dmf binary

@@ -10,6 +10,8 @@ Sydney removed U32 from the board and read it on an XGecu T48 on 2026-12-02. The
 
 ## Files
 
+- `rom/`: firmware images: chip reads, or the flat image from an update file
+
 | File | Size | Content |
 |---|---|---|
 | `rom/deskporte-fastplus-U32-rev4.2.bin` | 131072 | U32, 128 KB. |

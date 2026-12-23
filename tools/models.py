@@ -2,10 +2,19 @@
 # Copyright (C) 2026 D-Modem Authors
 """Metadata for each modem folder. tools/readme.py makes the README.md files from this table."""
 
+# The subfolders of a modem folder, and what each one holds.
+SECTIONS = {
+    "rom": "firmware images: chip reads, or the flat image from an update file",
+    "packages": "the original update files from the maker, as they were published",
+    "extracted": "parts that we cut or decoded from the images (for example DSP programs)",
+    "docs": "release notes and other text from the maker",
+    "photos": "photos of the modem",
+}
+
 MODELS = {
     "hayes/ultra-14400-1.3": {
         "title": "Hayes V-series ULTRA Smartmodem 14400 (2001US), firmware 1.3",
-        "read": "Sydney read the chips on 2026-12-04 with an XGecu programmer (Xgpro). Each chip was read more than one time and the reads agree.",
+        "source": "Sydney read the chips on 2026-12-04 with an XGecu programmer (Xgpro). Each chip was read more than one time and the reads agree.",
         "hardware": [
             "Controller: Zilog Z280.",
             "Data pump: Phylon chip set with two TMS320C25 DSPs, on daughterboard 09-00209.",
@@ -28,7 +37,7 @@ MODELS = {
     },
     "hayes/vseries-9600-1.4": {
         "title": "Hayes V-series Smartmodem 9600 (1000US), firmware 1.4",
-        "read": "Sydney read the chips on 2026-11-23 with an XGecu programmer (Xgpro). Each chip was read more than one time and the reads agree.",
+        "source": "Sydney read the chips on 2026-11-23 with an XGecu programmer (Xgpro). Each chip was read more than one time and the reads agree.",
         "hardware": [
             "Controller: Z80 family with an MMU and banked ROM.",
             "U12: 27C512, label \"HAYES (C)1989 04-00152 1.4\".",
@@ -45,7 +54,7 @@ MODELS = {
     },
     "microcom/ax-9624c-1.6": {
         "title": "Microcom AX/9624c, firmware rev 1.6",
-        "read": "Sydney read the chip on 2026-11-19 with an XGecu programmer (Xgpro). The chip was read more than one time and the reads agree.",
+        "source": "Sydney read the chip on 2026-11-19 with an XGecu programmer (Xgpro). The chip was read more than one time and the reads agree.",
         "hardware": [
             "CPU: NEC D70008 (Z80). The ROM is at CPU address 0x0000.",
             "U3: Microchip 27C256 (ID 0x29 0x8C), label \"0095001 REV 1.6\".",
@@ -60,7 +69,7 @@ MODELS = {
     },
     "microcom/qx-12k-1.3": {
         "title": "Microcom QX/12K (MNP Class 7), firmware rev 1.3",
-        "read": "Sydney read the chips on 2026-12-05. The chips are Mitsubishi M5L27256K. The ID check was off, because the chips gave ID 0x0304.",
+        "source": "Sydney read the chips on 2026-12-05. The chips are Mitsubishi M5L27256K. The ID check was off, because the chips gave ID 0x0304.",
         "hardware": [
             "CPU: Zilog Z84C0006 (Z80, 6 MHz), with Z80 SIO/2 and Z8536 CIO.",
             "Board 04-0006703-001 rev C, 1988.",
@@ -77,7 +86,7 @@ MODELS = {
     },
     "microcom/deskporte-fast-plus-4.2": {
         "title": "Microcom DeskPorte FAST+ (28.8), firmware rev 4.2",
-        "read": "Sydney removed U32 from the board and read it on an XGecu T48 on 2026-12-02. The chip was read more than one time and the reads agree.",
+        "source": "Sydney removed U32 from the board and read it on an XGecu T48 on 2026-12-02. The chip was read more than one time and the reads agree.",
         "hardware": [
             "CPU: Zilog Z80182.",
             "Data pump: Rockwell RC288DPi. The pump runs from its own mask ROM. This image does not contain the pump code.",
@@ -92,7 +101,7 @@ MODELS = {
     },
     "telebit/t2500-gf7.03": {
         "title": "Telebit T2500, firmware GF7.03",
-        "read": "Sydney read the chips on 2026-11-19 with an XGecu programmer (Xgpro), as 27C020. Each chip was read more than one time and the reads agree.",
+        "source": "Sydney read the chips on 2026-11-19 with an XGecu programmer (Xgpro), as 27C020. Each chip was read more than one time and the reads agree.",
         "hardware": [
             "CPU: Motorola 68000 (16-bit bus).",
             "Two 32-pin DIP ROMs, labels \"GF7.03 EVEN\" and \"GF7.03 ODD\". The chips are probably mask ROMs.",
@@ -112,7 +121,7 @@ MODELS = {
     },
     "telebit/t3000-la3.00": {
         "title": "Telebit T3000, firmware LA3.00",
-        "read": "Sydney read the chips on an XGecu T48 as AM27C020 (ID 0x01 0x97). The byte sum of each chip agrees with the checksum on its label.",
+        "source": "Sydney read the chips on an XGecu T48 as AM27C020 (ID 0x01 0x97). The byte sum of each chip agrees with the checksum on its label.",
         "hardware": [
             "CPU: Motorola MC68302FE16.",
             "Board: ASSY 11963-01, (C) 1991.",
@@ -131,7 +140,7 @@ MODELS = {
     },
     "zoom/56k-lt-voice-s052099g": {
         "title": "Zoom External 56K LT Voice Faxmodem (\"56K Dualmode\"), Lucent build s052099g",
-        "read": "Sydney supplied the file in 2026-11. The file name says EEPROM, but the file is the 256 KB program flash.",
+        "source": "Sydney supplied the file in 2026-11. The file name says EEPROM, but the file is the 256 KB program flash.",
         "hardware": [
             "Controller: Z180 class.",
             "Data pump: Lucent DSP16xx family. The pump mask ROM is not in this image.",
@@ -145,4 +154,136 @@ MODELS = {
             "The flash has no user profiles and no real serial number. The PnP serial is the placeholder `12345678`.",
         ],
     },
+    'usr/sportster-56k-updates': {   'title': 'U.S. Robotics Sportster 33.6 and 56K flash updates, 1996 to 1999',
+    'source': 'Source: the `updates/archive/*ud.exe` packages in the Internet Archive mirror of ftp.usr.com. '
+              'We unpacked each package with the `usrud.py` and `ihex.py` tools of the project and saved the '
+              'Intel HEX data as a flat binary.',
+    'hardware': ['One TMS320C5x-family DSP runs the controller and the data pump (probable).'],
+    'notes': [   '`docs/INDEX.txt` gives, for each package, the HEX name, the size, the PnP name, the build '
+                 'date and the address ranges.',
+                 'Most images start at 0x4004 or 0x4000. The low 16 KB (boot block) is not in them. '
+                 '`00568702ud`, `22222222ud` and `12345678ug` cover the full 0x0-0x3FFFF.',
+                 'The six `*winud.exe` packages, `005610aud` and the five `*206800ud` packages use a format '
+                 'that the tools cannot unpack yet. They are not here.']},
+    'usr/sportster-5686-v92': {   'title': 'U.S. Robotics 56K Faxmodem 5686 (V.92), firmware 5.4.76 and 5.4.79',
+    'source': 'Source: the USR flash update files for the 5686 (`.dmf` and `.hex`).',
+    'files': {},
+    'notes': [   'The `.bin` files are the flat images. The `.byteswapped.bin` files have the two bytes of '
+                 'each word swapped, so the text is readable.']},
+    'usr/courier-veverything-sv20': {   'title': 'U.S. Robotics Courier V.Everything, supervisor SV20 updates, 1996 to 1998',
+    'source': 'Source: the USR Courier flash update files (`.XMD`) and the release documents from the USR '
+              'site.',
+    'notes': ['`sv20-960920-v34.bin` is V.34 only. `sv20-980313-v90.bin` adds V.90.']},
+    'usr/courier-veverything-idsdl-3.02': {   'title': 'U.S. Robotics Courier V.Everything, ID_SDL 3.02 flash image',
+    'source': 'Source: the ID_SDL 3.02 update (`IDSDL302.XMD`) by Igor Diagilev, a modified Courier '
+              'V.Everything firmware (supervisor 7.3.14, DSP 3.0.13, 06/06/98). The D-Modem test suite and '
+              'courier-emu use this file.',
+    'files': {'IDSDL302.ROM': 'Flash image, 512 KB.'}},
+    'usr/courier-veverything-c51-mask-rom': {   'title': 'U.S. Robotics Courier V.Everything (20.16 MHz board), TMS320C51 mask ROM',
+    'source': 'Source: the on-chip ROM of the TMS320C51 DSP of a 20.16 MHz Courier V.Everything board, read '
+              'from the board for the courier-emu project.',
+    'files': {'c51-mask.rom': 'C51 mask ROM, 8K words (16 KB). It holds the DSP loader.'}},
+    'usr/courier-dual-standard-sup0305': {   'title': 'U.S. Robotics Courier HST Dual Standard, SUP0305 and DSP0529',
+    'source': 'Source: `DUAL0529.ZIP`, a public USR update for the Courier HST Dual Standard.',
+    'hardware': ['Controller: Intel 80188.', 'DSP: TMS320C25 (HST and V.32bis data pump).'],
+    'files': {   'courier-dual-standard-SUP0305-80188.rom': '80188 controller, 03/05/91.',
+                 'DSP0529.HI': 'TMS320C25 program, high bytes.',
+                 'DSP0529.LO': 'TMS320C25 program, low bytes.',
+                 'courier-dual-DSP0529-tms320c25-words-be.bin': 'HI and LO interleaved: big-endian 16-bit '
+                                                                'words. Use this file for disassembly.'}},
+    'usr/courier-hst-v32-u15-1990': {   'title': 'U.S. Robotics Courier 14400 HST / V.32, ROM U15 (1990)',
+    'source': 'Source: not recorded. The file was uploaded to the project on 2026-11-05.',
+    'hardware': [   'Credits in the image: INT80188 (controller), TMS32025 (DSP), SIG80451 (I/O processor), '
+                    'R9696DP (Rockwell data pump).'],
+    'files': {'courier-hst-v32-u15-1990-80188.bin': '27C512, 64 KB, dated 06/04/90.'}},
+    'usr/usr5637-usrflash-1.2.23': {   'title': 'U.S. Robotics USR5637 USB V.92 modem, firmware from USRFlash 1.2.23',
+    'source': 'Source: the USR Linux flash package USRFlash 1.2.23 (`svn1223.hex`, built 06/04/2012), '
+              'converted to a flat binary.',
+    'hardware': ['Conexant single-chip modem with an ARM controller. The DSP code is downloaded.'],
+    'files': {'usr5637-svn1223-arm.bin': 'ARM image, 280 KB.'}},
+    'usr/courier-3453c-2.3': {   'title': 'U.S. Robotics Courier V.Everything 56K (USR3453C), firmware 2.3.12 to 2.3.33',
+    'source': 'Source: the USR3453C firmware downloads from the USR support site, as published.',
+    'hardware': [   'Controller: 80C186EB compatible (Innovasic IA186EB).',
+                    'DSP: USR custom TMS320C52.',
+                    'Flash: MX29F800 (1 MB).']},
+    '3com/megahertz-pc-cards': {   'title': '3Com / Megahertz XJ5560, CC5560 and 3CXM556 PC Card modems, flash updates',
+    'source': 'Source: the flash update packages for the Megahertz PC Cards from the USRobotics support site '
+              '(`tc110.exe`, `tc204.exe`, `TC206.EXE`, `TB01R.EXE`, `xj5560.exe`, `3cxm556.exe` and the Mac '
+              '`.sit` packages).',
+    'files': {   'tc110.bin': 'TC110 (1998-02), the 8 flash pages of `Tc110.upf` as a flat binary. The '
+                              'D-Modem test suite uses this file.',
+                 'TC110-image-wordswapped.bin': 'TC110 with the bytes of each word swapped.',
+                 'TB01R-image-wordswapped.bin': 'TB01R with the bytes of each word swapped.'}},
+    'apex/mobile-plus-cellular': {   'title': 'Apex Data Mobile Plus V.32bis and V.34 cellular modems, firmware images',
+    'source': 'Source: 11 update packages from the Wayback Machine copies of `apexdata.com/BBSFiles/` and '
+              '`smartmodulartech.com/ftp/`, downloaded on 2026-11-15. We extracted 18 distinct 128 KB '
+              'images.',
+    'notes': ['The file name gives the model, the package and the first 8 hex digits of the SHA-256.']},
+    'ibm/pcc-33.6-cellular': {   'title': 'IBM PC Card 33.6 Data/Fax cellular modem, flash update',
+    'source': 'Source: the IBM support packages `336mod01.exe`, `336mod02.exe` and `336mod03.exe` '
+              '(self-extracting diskette images). The `.S37` files and `CSLPIBM.bin` come from `336mod03`. '
+              'We do not keep the diskette images, because they also hold IBM DOS.',
+    'files': {   'CSLPIBM.bin': 'Modem image from `CSLPIBM.S37`, as a flat binary.',
+                 'CSLPIBM.S37': 'Modem image, Motorola S-records.',
+                 'V34FLASH.EXE': 'The flash program.'},
+    'notes': ['The other `.S37` files are cellular phone adapter files (one for each phone maker).']},
+    'microcom/isporte-4000': {   'title': 'Microcom 4000 Series (ISPorte) quad and octal modem code, 1995 to 1998',
+    'source': 'Source: `ftp.microcom.com pub/4000_series/` (Compaq Microcom), as listed in '
+              '`docs/00_index.txt`.',
+    'hardware': ['Z80182 controller with Rockwell data pumps.'],
+    'notes': ['`packages/` has the original S-record files. `rom/` has four of them as flat binaries.']},
+    'microcom/deskporte-28.8p-travelcard-fast': {   'title': 'Microcom DeskPorte 28.8P and TravelCard FAST firmware',
+    'source': 'Source: the Microcom support CD of 1997 (`288P.ZIP`, `TCF.ZIP`, `TCFP.ZIP` and the FirmUp '
+              'program `FIRMUP95.EXE`). We decoded the ASCII hex files into flat binaries.',
+    'files': {   'deskporte-28.8P-M042116P.bin': 'DeskPorte 28.8P, M042116P, decoded.',
+                 'travelcard-fast-M012315.bin': 'TravelCard FAST, M012315, decoded.'}},
+    'microcom/deskporte-33.6s': {   'title': 'Microcom DeskPorte 33.6S firmware 2.3 (Rockwell)',
+    'source': 'Source: a Microcom firmware update package, converted to a flat binary.',
+    'files': {'microcom-deskporte-33.6S-27-1563-1-A-2.3_14-rockwell.bin': '128 KB image.'}},
+    'rockwell/vdi56sp': {   'title': 'Rockwell VDI56SP modem: K56flex 1.12AC and V.90 2.065 firmware',
+    'source': 'Source: the FlashCom update packages `Rockwell-VDI56SP-K56FLEX.zip` and '
+              '`Rockwell-VDI56SP-V90.zip`. We converted the `.S37` files to flat binaries.',
+    'files': {   'V1120PWA-k56flex.bin': '"MODEM V1.12AC 02-15-1998", K56flex.',
+                 '265P1715-v90.bin': 'V2.065, V.90 and K56flex.',
+                 'BPFLV43-loader-at8000.bin': 'Flash loader, loaded at 0x8000.'},
+    'notes': ['`docs/` has the AT command tables of the two images.']},
+    'conexant/hcf-dsp-code': {   'title': 'Rockwell / Conexant HCF modem DSP code from drivers',
+    'source': 'Source: the DSP code that the HCF drivers download into the modem. We extracted it from the '
+              'Phoebe Pocket 56K drivers (Windows 98 and Windows 2000), Linuxant hcfpcimodem 1.21 and '
+              'hcfusbmodem 1.21 (PowerPC), and the VDI56SP V.90 image.',
+    'notes': [   'CTL files are for the 65C02-family controller. SPX files are for the signal processor.',
+                 'The number in a file name is the offset of the image in its source file.']},
+    'zyxel/u-1496e-plus-6.13': {   'title': 'ZyXEL U-1496E+, firmware 6.13',
+    'source': 'Source: an EPROM pair (U24, U25) and photos, downloaded from a website.',
+    'files': {   'zyxel_u24_v6.13.bin': 'U24, 128 KB.',
+                 'zyxel_u25_v6.13.bin': 'U25, 128 KB.',
+                 'u1496e-6.13.bin': 'U24 and U25 decoded into one 68000 image.'}},
+    'zyxel/u-1496e-6.15-and-s-plus-5.06b': {   'title': 'ZyXEL U-1496E 6.15 M and U-1496 S+ 5.06 beta',
+    'source': 'Source: the Internet Archive items `zyxel_rom_u1496e` (U-1496E 6.15 M) and `RM506BSP_ZIP` '
+              '(U-1496 S+ 5.06 beta, 1993).',
+    'files': {   'TMS27C010A@DIP32_u24.BIN': 'U-1496E 6.15, U24.',
+                 'TMS27C010A@DIP32_u25.BIN': 'U-1496E 6.15, U25.',
+                 'RM506BSP.U24': 'S+ 5.06b, U24.',
+                 'RM506BSP.U25': 'S+ 5.06b, U25.',
+                 'u1496e-6.15.bin': '6.15 decoded into one 68000 image.',
+                 'u1496s-5.06b.bin': '5.06b decoded into one 68000 image.'},
+    'notes': ['`extracted/zyx-dsp/` has the TMS320C25 programs that the 68000 loads into the two DSPs.']},
+    'zyxel/ftp-zyxel-2014': {   'title': 'ZyXEL Elite 2864, 2864I, 2864L, U-336 and Omni 288S official firmware',
+    'source': 'Source: a 2014 mirror of the ZyXEL FTP site, on the Internet Archive. 35 official images, as '
+              'published.'},
+    'zyxel/elite-2864i-v90': {   'title': 'ZyXEL Elite 2864I V.90 client (APCM) and server (DPCM) firmware, 1999',
+    'source': 'Source: the Osmocom retronetworking wiki. USA and Europe builds of the client and of the '
+              'server.',
+    'notes': [   '`extracted/` has the DSP programs that we cut from `eida201d` and from the Elite 2864 1.21 '
+                 'image.']},
+    'zyxel/elite-2864-1995': {   'title': 'ZyXEL Elite 2864 firmware 0.03 to 1.10 and 2864I 2.00',
+    'source': 'Source: discmaster (archived BBS and CD-ROM files). The zip files are as published, with '
+              'release notes.'},
+    'zyxel/elite-2864i-1.11-europe': {   'title': 'ZyXEL Elite 2864I firmware 1.11, Europe (10/1995)',
+    'source': 'Source: the Internet Archive item `zyxel-elite-2864i-firmware-v111-europe` (a floppy image '
+              'with an LHarc archive).',
+    'files': {   'e2864ie.111': 'Raw 68000-family image, 795 KB, loaded with `ATUPX`.',
+                 'e2864i.rln': 'Release note.',
+                 '2864i.mnu': 'Manual.'},
+    'notes': ['`extracted/` has the DSP programs that the 68000 loads.']},
 }

@@ -11,14 +11,16 @@ Sydney read the chips on 2026-12-04 with an XGecu programmer (Xgpro). Each chip 
 
 ## Files
 
+- `rom/`: firmware images: chip reads, or the flat image from an update file
+
 | File | Size | Content |
 |---|---|---|
-| `rom/u20-04-00455-raw-27c4096-512k.bin` | 524288 | U20 read as 27C4096 (512 KB). It has four equal copies of the 128 KB ROM. |
+| `rom/phylon-u11-04-00471-hi.bin` | 32768 | U11, high byte of each TMS320C25 word. |
+| `rom/phylon-u11u12-tms320c25-64k-be.bin` | 65536 | U11 and U12 interleaved: 32K words of TMS320C25 program, big-endian. Use this file for disassembly. |
+| `rom/phylon-u12-04-00472-lo.bin` | 32768 | U12, low byte of each TMS320C25 word. |
 | `rom/u20-04-00455-128k-programmer-order.bin` | 131072 | U20, first 128 KB, byte order as the programmer saved it. |
 | `rom/u20-04-00455-128k-z280.bin` | 131072 | U20, 128 KB, two bytes of each word swapped. This is the order that the Z280 sees. Use this file for disassembly. |
-| `rom/phylon-u11-04-00471-hi.bin` | 32768 | U11, high byte of each TMS320C25 word. |
-| `rom/phylon-u12-04-00472-lo.bin` | 32768 | U12, low byte of each TMS320C25 word. |
-| `rom/phylon-u11u12-tms320c25-64k-be.bin` | 65536 | U11 and U12 interleaved: 32K words of TMS320C25 program, big-endian. Use this file for disassembly. |
+| `rom/u20-04-00455-raw-27c4096-512k.bin` | 524288 | U20 read as 27C4096 (512 KB). It has four equal copies of the 128 KB ROM. |
 
 The SHA-256 of each file is in [SHA256SUMS](SHA256SUMS).
 

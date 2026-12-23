@@ -1,8 +1,8 @@
 # Notice
 
-The firmware images in this repository are the work of their makers (for example Hayes Microcomputer Products, Microcom, Telebit, Zoom Telephonics, Lucent Technologies and Phylon Communications) and of their successors. The D-Modem Authors do not claim copyright in the images. The licence of this repository does not apply to them.
+The firmware images in this repository are the work of their makers (for example Hayes Microcomputer Products, Microcom, Telebit, U.S. Robotics, 3Com, ZyXEL, Rockwell, Conexant, IBM, Apex Data, Zoom Telephonics, Lucent Technologies and Phylon Communications) and of their successors. The D-Modem Authors do not claim copyright in the images. The licence of this repository does not apply to them.
 
-We publish the images for preservation, research and interoperability. The modems were made between 1985 and 1999 and are no longer sold or supported.
+We publish the images for preservation, research and interoperability. Most of the modems were made between 1985 and 2006 and are no longer sold or supported.
 
 If you hold the rights in an image and you want us to remove it, open an issue in this repository.
 

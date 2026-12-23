@@ -10,6 +10,8 @@ Sydney read the chips on 2026-11-23 with an XGecu programmer (Xgpro). Each chip 
 
 ## Files
 
+- `rom/`: firmware images: chip reads, or the flat image from an update file
+
 | File | Size | Content |
 |---|---|---|
 | `rom/u12-27c512-64k.bin` | 65536 | U12, main program (64 KB). |

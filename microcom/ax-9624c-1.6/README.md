@@ -9,6 +9,8 @@ Sydney read the chip on 2026-11-19 with an XGecu programmer (Xgpro). The chip wa
 
 ## Files
 
+- `rom/`: firmware images: chip reads, or the flat image from an update file
+
 | File | Size | Content |
 |---|---|---|
 | `rom/0095001-rev1.6-27c256.bin` | 32768 | U3, 32 KB. |

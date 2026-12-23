@@ -1,0 +1,116 @@
+00083907ud.exe         0083907M.HEX    233264  U.S. Robotics Inc. 33.6 Data/FAX         8/29/97    | 4004-6c03 10000-1c94b 20000-2b1f5 30000-3cf33
+00083908ud.exe         083908M.HEX     232884  U.S. Robotics 33600 FAX EXT              6/4/98     | 4004-9099 10000-1eb1f 20000-2b2c3 30000-3cdb7
+00083909ud.exe         F40E0C23.HEX    236458  U.S. Robotics 56K FAX EXT                12/23/98   | 4004-5583 6000-60ff 8000-ecd1 10000-1ef5d 20000-2af5d 30000-
+00084004ud.exe         AKI_1210.HEX    229050  -                                        12/10/96   | 4004-fe19 10000-1c8ff 20000-29495 30000-3bebd
+00084005ud.exe         0084005M.HEX    233188  U.S. Robotics Inc. 33.6 Data/FAX         9/11/97    | 4004-6d37 10000-1c94b 20000-2b04b 30000-3cee7
+00117102ud.exe         117102M.HEX     285192  U.S. Robotics Inc. 33.6 Voice            9/30/97    | 4004-6dfd 10000-1d827 20000-2e9d5 30000-3ea2d 40000-49a0b
+00178300ud.exe         178600BT.HEX     16384  -                                        -          | 0-2307 3fdc-3fff
+00178300winud.exe EXTRACT FAIL IndexError: index out of range
+00178400ud.exe EXTRACT FAIL IndexError: index out of range
+00178500ud.exe         568500M.HEX     242382  U.S. Robotics 56K Voice INT              2/24/98   x2 modulation,V.90 modulation | 4004-a5b3 10000-1ed47 20000-2eae1 30000-3f2d1
+00178600ud.exe         OV3EXT_D.HEX    236738  U.S. Robotics 56K FAX EXT)FF             5/26/98   x2 modulation,V.90 modulation | 4004-7469 10000-1f69b 20000-2a039 30000-3dcc5
+00178602ud.exe         568600M.HEX     237136  U.S. Robotics 56K FAX EXT                10/30/98  x2 modulation,V.90 modulation | 4004-5e13 8000-e5d5 10000-1f973 20000-2ae5d 30000-3de53
+00178700ud.exe         OV3INT_D.HEX    236656  U.S. Robotics 56K FAX INT)FF             5/26/98   x2 modulation,V.90 modulation | 4004-759d 10000-1f69b 20000-29e8f 30000-3dc73
+00178701ud.exe         568700M.HEX     237086  U.S. Robotics 56K FAX INT                11/5/98   x2 modulation,V.90 modulation | 4004-5e9b 8000-e61b 10000-1f973 20000-2acb3 30000-3de21
+00178702ud.exe         568700M.HEX     237086  U.S. Robotics 56K FAX INT                11/5/98   x2 modulation,V.90 modulation | 4004-5e9b 8000-e61b 10000-1f973 20000-2acb3 30000-3de21
+00260500ud.exe         560500MA.HEX    337252  U.S. Robotics 56K Voice Pro EXTr0        11/17/98  x2 modulation,V.90 modulation | 4004-a88b 10000-1ee35 20000-2f9a5 30000-3f959 40000-4b137 50
+00560500ud.exe         560500MA.HEX    337252  U.S. Robotics 56K Voice Pro EXTr0        11/17/98  x2 modulation,V.90 modulation | 4004-a88b 10000-1ee35 20000-2f9a5 30000-3f959 40000-4b137 50
+00561000ud.exe         CONDOR~1.HEX    245760  U.S. Robotics 56K FAX                    11/8/99   x2 modulation,V.90 modulation | 4000-5fff 8000-3ffff
+005610aud.exe DF.HEX IHEX FAIL
+00561300ud.exe         MOHAWK.HEX      285192  U.S. Robotics 56K FAX                    -         x2 modulation,V.90 modulation | 4004-5445 6000-60ff 8000-eaa1 10000-1fb43 20000-2c02f 30000-
+00568300winud.exe EXTRACT FAIL IndexError: index out of range
+00568301winud.exe EXTRACT FAIL IndexError: index out of range
+00568301wntud.exe EXTRACT FAIL IndexError: index out of range
+00568400ud.exe         568400M.HEX     242318  U.S. Robotics 56K Voice EXT              2/24/98   x2 modulation,V.90 modulation | 4004-a457 10000-1ed47 20000-2ec8b 30000-3f291
+00568500ud.exe         568500M.HEX     242382  U.S. Robotics 56K Voice INT              2/24/98   x2 modulation,V.90 modulation | 4004-a5b3 10000-1ed47 20000-2eae1 30000-3f2d1
+00568600ud.exe         568600M.HEX     237136  U.S. Robotics 56K FAX EXT                10/30/98  x2 modulation,V.90 modulation | 4004-5e13 8000-e5d5 10000-1f973 20000-2ae5d 30000-3de53
+00568602ud.exe         568602M.HEX     237136  U.S. Robotics 56K FAX EXT                10/29/98  x2 modulation,V.90 modulation | 4004-5e13 8000-e5d5 10000-1f973 20000-2ae5d 30000-3de53
+00568603ud.exe         568603M.HEX     238302  U.S. Robotics 56K FAX EXT                11/19/99  x2 modulation,V.90 modulation | 4004-5e25 6000-60ff 8000-e663 10000-1f9e7 20000-2b095 30000-
+00568700ud.exe         568700M.HEX     237086  U.S. Robotics 56K FAX INT                11/5/98   x2 modulation,V.90 modulation | 4004-5e9b 8000-e61b 10000-1f973 20000-2acb3 30000-3de21
+00568702ud.exe         FC0408.HEX      262144  U.S. Robotics 56K FAX INT                4/7/99    x2 modulation,V.90 modulation | 0-3ffff
+00569800winud.exe EXTRACT FAIL IndexError: index out of range
+00569900winud.exe EXTRACT FAIL IndexError: index out of range
+01166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+01166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+01174200ud.exe         F5ZI0513.HEX    285192  U.S. Robotics 56K Voice                  5/13/98   x2 modulation,V.90 modulation | 4004-a773 10000-1eaa3 20000-2f49d 30000-3ff31 40000-49a0b
+01206800ud.exe 9DC7.HEX IHEX FAIL
+01222500ud.exe         12-2-8.HEX      507900  U.S. Robotics Inc. 56.0 Voice            5/7/97    x2 modulation,V.90 modulation | 4004-b58b 10000-1ebe9 20000-2b2fb 30000-39ac5 40000-4fba9 50
+01562500ud.exe         12-2-8.HEX      507900  U.S. Robotics Inc. 56.0 Voice            5/7/97    x2 modulation,V.90 modulation | 4004-b58b 10000-1ebe9 20000-2b2fb 30000-39ac5 40000-4fba9 50
+02166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+02166301ud.exe         F2ZE0429.HEX    442402  U.S. Robotics 56K Voice EXT              4/29/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe13 40000-47e17 50
+02174200ud.exe         F5ZI0513.HEX    285192  U.S. Robotics 56K Voice                  5/13/98   x2 modulation,V.90 modulation | 4004-a773 10000-1eaa3 20000-2f49d 30000-3ff31 40000-49a0b
+02206800ud.exe         NO_DLE_D.HEX    507900  U.S. Robotics 56K Message                8/14/98   x2 modulation,V.90 modulation | 4004-ad4f 10000-1eb0b 20000-2b49f 30000-39ac5 40000-4f461 50
+02222500ud.exe         12-2-8.HEX      507900  U.S. Robotics Inc. 56.0 Voice            5/7/97    x2 modulation,V.90 modulation | 4004-b58b 10000-1ebe9 20000-2b2fb 30000-39ac5 40000-4fba9 50
+02562500ud.exe         12-2-8.HEX      507900  U.S. Robotics Inc. 56.0 Voice            5/7/97    x2 modulation,V.90 modulation | 4004-b58b 10000-1ebe9 20000-2b2fb 30000-39ac5 40000-4fba9 50
+03166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+03166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+03206800ud.exe         FCZE0505.HEX    507900  U.S. Robotics 56K Message                5/5/98    x2 modulation,V.90 modulation | 4004-ac8b 10000-1eab9 20000-2b49f 30000-39ac5 40000-4f45b 50
+04166300ud.exe         045663.HEX      285192  U.S. Robotics 56K Voice EXT              3/31/98   x2 modulation,V.90 modulation | 4004-a64f 10000-1eaa3 20000-2f5f7 30000-3fe2f 40000-49a0b
+04166301ud.exe         0416631.HEX     442402  U.S. Robotics 56K Voice EXT              4/28/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+04207600ud.exe         045676.HEX      285192  U.S. Robotics 56K FAX EXT                3/2/98    x2 modulation,V.90 modulation | 4004-9187 10000-1e9eb 20000-2bde3 30000-3e247 40000-49a0b
+05166301ud.exe         0516631.HEX     442402  U.S. Robotics 56K Voice EXT              4/24/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe09 40000-47e17 50
+05207600ud.exe         055676.HEX      285192  U.S. Robotics 56K FAX EXT                3/2/98    x2 modulation,V.90 modulation | 4004-9187 10000-1e9eb 20000-2bde3 30000-3e241 40000-49a0b
+05231800ud.exe         055618.HEX      237704  U.S. Robotics 56K FAX                    3/2/98    x2 modulation,V.90 modulation | 4004-8ea9 10000-1ec65 20000-2bf77 30000-3e08b
+06166300ud.exe         F5ZE0417.HEX    285192  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a64f 10000-1eaa3 20000-2f649 30000-3fe7b 40000-49a0b
+06166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+06206800ud.exe 9DC7.HEX IHEX FAIL
+06222500ud.exe         12-2-8.HEX      507900  U.S. Robotics Inc. 56.0 Voice            5/7/97    x2 modulation,V.90 modulation | 4004-b58b 10000-1ebe9 20000-2b2fb 30000-39ac5 40000-4fba9 50
+06562500ud.exe         12-2-8.HEX      507900  U.S. Robotics Inc. 56.0 Voice            5/7/97    x2 modulation,V.90 modulation | 4004-b58b 10000-1ebe9 20000-2b2fb 30000-39ac5 40000-4fba9 50
+07166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+07166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+07206800ud.exe         FCZE0416.HEX    507900  U.S. Robotics 56K Message                4/16/98   x2 modulation,V.90 modulation | 4004-ac87 10000-1eab9 20000-2b49f 30000-39ac5 40000-4f3f9 50
+08166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+08166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+08206800ud.exe         FCZE0416.HEX    507900  U.S. Robotics 56K Message                4/16/98   x2 modulation,V.90 modulation | 4004-ac87 10000-1eab9 20000-2b49f 30000-39ac5 40000-4f3f9 50
+09174200ud.exe         F5ZI0513.HEX    285192  U.S. Robotics 56K Voice                  5/13/98   x2 modulation,V.90 modulation | 4004-a773 10000-1eaa3 20000-2f49d 30000-3ff31 40000-49a0b
+09206800ud.exe         FCZE0416.HEX    507900  U.S. Robotics 56K Message                4/16/98   x2 modulation,V.90 modulation | 4004-ac87 10000-1eab9 20000-2b49f 30000-39ac5 40000-4f3f9 50
+10166300ud.exe         C511A.HEX       285192  U.S. Robotics 56K Voice EXT              3/26/98   x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe35 40000-49a0b
+10166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+10206800ud.exe 9DC7.HEX IHEX FAIL
+10222500ud.exe         12-2-8.HEX      507900  U.S. Robotics Inc. 56.0 Voice            5/7/97    x2 modulation,V.90 modulation | 4004-b58b 10000-1ebe9 20000-2b2fb 30000-39ac5 40000-4fba9 50
+10562500ud.exe         12-2-8.HEX      507900  U.S. Robotics Inc. 56.0 Voice            5/7/97    x2 modulation,V.90 modulation | 4004-b58b 10000-1ebe9 20000-2b2fb 30000-39ac5 40000-4fba9 50
+10657.exe              OV3EXT_D.HEX    236738  U.S. Robotics 56K FAX EXT)FF             5/26/98   x2 modulation,V.90 modulation | 4004-7469 10000-1f69b 20000-2a039 30000-3dcc5
+10876.exe              OV3EXT_D.HEX    236738  U.S. Robotics 56K FAX EXT)FF             5/26/98   x2 modulation,V.90 modulation | 4004-7469 10000-1f69b 20000-2a039 30000-3dcc5
+10922.exe              OV3EXT_D.HEX    236738  U.S. Robotics 56K FAX EXT)FF             5/26/98   x2 modulation,V.90 modulation | 4004-7469 10000-1f69b 20000-2a039 30000-3dcc5
+11111111ud.exe         115M~1.HEX      238302  U.S. Robotics 56K FAX EXT                11/5/99   x2 modulation,V.90 modulation | 4004-5e25 6000-60ff 8000-e663 10000-1f9e7 20000-2b095 30000-
+11166300ud.exe         F5ZE0407.HEX    285192  U.S. Robotics 56K Voice EXT              4/7/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1eaa3 20000-2f61d 30000-3fe25 40000-49a0b
+11166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+11166301ug.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+11206800ud.exe         FCZE0416.HEX    507900  U.S. Robotics 56K Message                4/16/98   x2 modulation,V.90 modulation | 4004-ac87 10000-1eab9 20000-2b49f 30000-39ac5 40000-4f3f9 50
+12121212ud.exe         LAB1008.HEX     238302  U.S. Robotics 56K FAX EXT                10/7/99   x2 modulation,V.90 modulation | 4004-5de5 6000-60ff 8000-e663 10000-1f9e5 20000-2b095 30000-
+12345678ug.exe         568603M.HEX     245760  U.S. Robotics 56K FAX EXT                10/7/99   x2 modulation,V.90 modulation | 4000-5fff 8000-3ffff
+13166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+13166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+13166301ug.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+13174200ud.exe         F5ZI0513.HEX    285192  U.S. Robotics 56K Voice                  5/13/98   x2 modulation,V.90 modulation | 4004-a773 10000-1eaa3 20000-2f49d 30000-3ff31 40000-49a0b
+13206800ud.exe 9DC7.HEX IHEX FAIL
+13222500ud.exe         12-2-8.HEX      507900  U.S. Robotics Inc. 56.0 Voice            5/7/97    x2 modulation,V.90 modulation | 4004-b58b 10000-1ebe9 20000-2b2fb 30000-39ac5 40000-4fba9 50
+13562500ud.exe         12-2-8.HEX      507900  U.S. Robotics Inc. 56.0 Voice            5/7/97    x2 modulation,V.90 modulation | 4004-b58b 10000-1ebe9 20000-2b2fb 30000-39ac5 40000-4fba9 50
+15166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+15166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+15206800ud.exe         FC7E0501.HEX    507900  U.S. Robotics 56K Message                5/1/98    x2 modulation,V.90 modulation | 4004-ac8b 10000-1eab9 20000-2b49f 30000-39ac5 40000-4f447 50
+17166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+17166301ud.exe         F2ZE0429.HEX    442402  U.S. Robotics 56K Voice EXT              4/29/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe13 40000-47e17 50
+17166301ug.exe         F2ZE0429.HEX    442402  U.S. Robotics 56K Voice EXT              4/29/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe13 40000-47e17 50
+17206800ud.exe         FCZE0505.HEX    507900  U.S. Robotics 56K Message                5/5/98    x2 modulation,V.90 modulation | 4004-ac8b 10000-1eab9 20000-2b49f 30000-39ac5 40000-4f45b 50
+18166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+19166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+19166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+19206800ud.exe         MESS_PLU.HEX    507900  U.S. Robotics 56K Message                6/3/98    x2 modulation,V.90 modulation | 4004-ac8b 10000-1eab9 20000-2b49f 30000-39ac5 40000-4f45b 50
+19566800ud.exe         MESS_PLU.HEX    507900  U.S. Robotics 56K Message                6/3/98    x2 modulation,V.90 modulation | 4004-ac8b 10000-1eab9 20000-2b49f 30000-39ac5 40000-4f45b 50
+20166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+20166301ud.exe         C511A.HEX       442402  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a72b 10000-1ebcd 20000-2f73d 30000-3fe0f 40000-47e17 50
+22166300ud.exe         F5ZE0331.HEX    285192  U.S. Robotics 56K Voice EXT              3/31/98   x2 modulation,V.90 modulation | 4004-a64f 10000-1eaa3 20000-2f5f7 30000-3fe2f 40000-49a0b
+22206800ud.exe         FCZE0430.HEX    507900  U.S. Robotics 56K Message                4/30/98   x2 modulation,V.90 modulation | 4004-ac87 10000-1eab9 20000-2b49f 30000-39ac5 40000-4f44d 50
+22222222ud.exe         568603CO.HEX    262144  U.S. Robotics 56K FAX EXT                10/7/99   x2 modulation,V.90 modulation | 0-5fff 8000-3ffff
+33166300ud.exe         335663.HEX      285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+33207600ud.exe         335676.HEX      285192  U.S. Robotics 56K FAX EXT                2/13/98   x2 modulation,V.90 modulation | 4004-9187 10000-1e8fb 20000-2bdd9 30000-3e0e7 40000-49a0b
+33231800ud.exe         335618.HEX      237710  U.S. Robotics 56K FAX                    3/2/98    x2 modulation,V.90 modulation | 4004-8ea9 10000-1ec65 20000-2bf77 30000-3e091
+33243500ud.exe         335635.HEX      285192  U.S. Robotics 56K Voice                  4/17/98   x2 modulation,V.90 modulation | 4004-a385 10000-1ed1d 20000-2f9b7 30000-3fc4d 40000-49a0b
+45166300ud.exe         455663.HEX      285192  U.S. Robotics 56K Voice EXT              4/17/98   x2 modulation,V.90 modulation | 4004-a64f 10000-1eaa3 20000-2f649 30000-3fe7b 40000-49a0b
+45207600ud.exe         455676.HEX      285192  U.S. Robotics 56K FAX EXT                3/2/98    x2 modulation,V.90 modulation | 4004-9187 10000-1e9eb 20000-2bde3 30000-3e247 40000-49a0b
+45231800ud.exe         455635.HEX      285192  U.S. Robotics 56K Voice                  3/30/98   x2 modulation,V.90 modulation | 4004-a385 10000-1ed39 20000-2f965 30000-3fbfd 40000-49a0b
+45243500ud.exe         455635.HEX      285192  U.S. Robotics 56K Voice                  3/30/98   x2 modulation,V.90 modulation | 4004-a385 10000-1ed39 20000-2f965 30000-3fbfd 40000-49a0b
+99166300ud.exe         F5ZE0302.HEX    285192  U.S. Robotics 56K Voice EXT              3/2/98    x2 modulation,V.90 modulation | 4004-a64f 10000-1ea8b 20000-2f5e5 30000-3fe2b 40000-49a0b
+99174200ud.exe         F5ZI0513.HEX    285192  U.S. Robotics 56K Voice                  5/13/98   x2 modulation,V.90 modulation | 4004-a773 10000-1eaa3 20000-2f49d 30000-3ff31 40000-49a0b
+Avengerud.exe EXTRACT FAIL pefile.PEFormatError: 'DOS Header magic not found.'

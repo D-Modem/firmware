@@ -9,6 +9,8 @@ Sydney supplied the file in 2026-11. The file name says EEPROM, but the file is 
 
 ## Files
 
+- `rom/`: firmware images: chip reads, or the flat image from an update file
+
 | File | Size | Content |
 |---|---|---|
 | `rom/ZOOM_56k_EEPROM.BIN` | 262144 | Program flash, 256 KB. |

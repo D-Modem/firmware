@@ -12,10 +12,16 @@ Sydney read the chips on an XGecu T48 as AM27C020 (ID 0x01 0x97). The byte sum o
 
 ## Files
 
+- `rom/`: firmware images: chip reads, or the flat image from an update file
+- `extracted/`: parts that we cut or decoded from the images (for example DSP programs)
+
 | File | Size | Content |
 |---|---|---|
-| `rom/T3000_LA3.00_U4_HIGH.bin` | 262144 | U4, high byte (D15-D8), 256 KB. Byte sum 0xFA26. |
+| `extracted/imageA_v32bis-ccitt_pm.bin` | 131072 |  |
+| `extracted/imageB_pep_pm.bin` | 131072 |  |
+| `extracted/imageC_selftest_pm.bin` | 131072 |  |
 | `rom/T3000_LA3.00_U13_LOW.bin` | 262144 | U13, low byte (D7-D0), 256 KB. Byte sum 0xC535. |
+| `rom/T3000_LA3.00_U4_HIGH.bin` | 262144 | U4, high byte (D15-D8), 256 KB. Byte sum 0xFA26. |
 | `rom/T3000_LA3.00_combined.bin` | 524288 | U4 and U13 interleaved: 512 KB 68000 image, big-endian. Use this file for disassembly. |
 
 The SHA-256 of each file is in [SHA256SUMS](SHA256SUMS).

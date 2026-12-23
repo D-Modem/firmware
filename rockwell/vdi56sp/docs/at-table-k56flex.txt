@@ -1,0 +1,89 @@
+root @01f06
+AT\r handler 1fbf max 0
+AT! handler 2350 max 0
+AT= handler 2049 max 0
+AT? handler 20ef max 0
+ATA handler 20ff max 0
+ATB bitfield mask bf reg 0650 max 1
+ATC handler 2126 max 1
+ATD handler 212b max 0
+ATE bitfield mask fd reg 014b max 1
+ATF handler 21ef max 19
+ATH handler 21f0 max 1
+ATI handler 2281 max 200
+ATL bitfield mask fc reg 004e max 3
+ATM bitfield mask f3 reg 024e max 3
+ATN handler 1fd6 max 1
+ATO handler 230a max 1
+ATP handler 232d max 0
+ATQ bitfield mask fb reg 024b max 1
+ATS handler 2330 max 0
+ATT handler 234d max 0
+ATV bitfield mask f7 reg 034b max 1
+ATW bitfield mask f3 reg 0252 max 2
+ATX handler 2353 max 4
+ATY bitfield mask 7f reg 074d max 1
+ATZ handler 2368 max 1
+AT" -> subtable @23c1 (1 cmds)
+  AT"? handler 348f max 1
+AT- -> subtable @23c6 (8 cmds)
+  AT-A handler 23ee max 0
+  AT-B handler 25a8 max 0
+  AT-C handler 260f max 3
+  AT-K handler 262d max 2
+  AT-M handler 25b3 max 1
+  AT-Q bitfield mask 7f reg 0757 max 1
+  AT-U handler 2607 max 7
+  AT-S handler 2434 max 0
+AT) handler 263a max 0
+AT@ handler 2670 max 0
+AT: handler 2699 max 0
+AT% -> subtable @34af (10 cmds)
+  AT%C handler 34e1 max 3
+  AT%E handler 34fe max 3
+  AT%L handler 351b max 0
+  AT%Q handler 3531 max 1
+  AT%T handler 35c7 max 0
+  AT%U handler 3676 max 1
+  AT%% handler 3621 max 3
+  AT%! handler 3638 max 0
+  AT%7 handler 368c max 0
+  AT%8 handler 36fc max 0
+AT& -> subtable @2890 (18 cmds)
+  AT&C bitfield mask df reg 054d max 1
+  AT&D bitfield mask e7 reg 034d max 3
+  AT&F handler 28ea max 1
+  AT&G handler 290f max 2
+  AT&J bitfield mask fe reg 004d max 1
+  AT&K handler 2927 max 6
+  AT&L bitfield mask fb reg 0250 max 0
+  AT&M handler 2941 max 3
+  AT&P handler 2974 max 3
+  AT&Q handler 2941 max 6
+  AT&R bitfield mask fb reg 024d max 1
+  AT&S bitfield mask bf reg 064d max 1
+  AT&T handler 298e max 8
+  AT&V handler 2a30 max 2
+  AT&W handler 337c max 1
+  AT&X bitfield mask cf reg 0450 max 2
+  AT&Y handler 337f max 1
+  AT&Z handler 3382 max 0
+AT\\ -> subtable @33c5 (8 cmds)
+  AT\\A bitfield mask 3f reg 0656 max 3
+  AT\\B handler 33ed max 9
+  AT\\G bitfield mask f7 reg 0357 max 1
+  AT\\J bitfield mask df reg 0557 max 1
+  AT\\K bitfield mask c7 reg 0356 max 5
+  AT\\L bitfield mask ef reg 0457 max 1
+  AT\\N handler 3433 max 5
+  AT\\V bitfield mask fe reg 0052 max 1
+AT* -> subtable @376c (6 cmds)
+  AT*B handler 378d max 0
+  AT*D handler 3799 max 0
+  AT** handler 378a max 5
+  AT*H bitfield mask 3f reg 0651 max 2
+  AT*N handler 37a5 max 0
+  AT*Z handler 37e7 max 1
+AT# handler 2821 max 0
+AT+ handler 26c2 max 0
+AT$ -> subtable @37e7 (0 cmds)

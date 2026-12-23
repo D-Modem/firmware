@@ -11,6 +11,8 @@ Sydney read the chips on 2026-12-05. The chips are Mitsubishi M5L27256K. The ID 
 
 ## Files
 
+- `rom/`: firmware images: chip reads, or the flat image from an update file
+
 | File | Size | Content |
 |---|---|---|
 | `rom/u16-27-0000166-001-rev1.3.bin` | 32768 | U16, main code. CPU address 0x0000. |
