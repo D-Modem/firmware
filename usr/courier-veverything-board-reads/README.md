@@ -10,9 +10,11 @@ Sydney read the flash over the serial port of each board with the courier-emu re
 ## Files
 
 - `rom/`: firmware images: chip reads, or the flat image from an update file
+- `docs/`: release notes and other text from the maker
 
 | File | Size | Content |
 |---|---|---|
+| `docs/courier-veverything-command-reference-494-01.pdf` | 1828744 | 3Com Courier V.Everything Modem Command Reference, part 1.024.2129-01 (June 2000). We took it from `494-01.zip` in courier-emu. |
 | `rom/australia-061-7.4.16-dsp3.0.13.bin` | 524288 | Australian board 1: supervisor 061-7.4.16 (04/30/98), DSP 3.0.13. |
 | `rom/australia-061-7.6.7-dsp3.1.2.bin` | 524288 | Australian board 2: supervisor 061-7.6.7 (12/02/98), DSP 3.1.2. |
 | `rom/c5x-onchip-rom-25mhz-2806.bin` | 16384 | TMS320C5x on-chip ROM of the 25 MHz board 2806, 8K words. The first 2K words are the same as the 20.16 MHz read in `usr/courier-veverything-c51-mask-rom`. |
