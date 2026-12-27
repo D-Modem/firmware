@@ -1,6 +1,6 @@
 # Contributing
 
-We welcome new dumps of modem firmware. Follow the steps in [docs/collection.md](docs/collection.md). Write all technical documentation in ASD-STE100 Simplified Technical English. Follow [docs/STYLE.md](docs/STYLE.md).
+We welcome new dumps of modem firmware. Follow the steps in [docs/collection.md](docs/collection.md). Write all technical documentation in Simplified Technical English. Follow [docs/STYLE.md](docs/STYLE.md).
 
 ## Sign-off
 
