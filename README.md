@@ -1,8 +1,14 @@
 # D-Modem firmware
 
+[![part of D-Modem suite](https://raw.githubusercontent.com/D-Modem/brand/main/badges/d-modem-suite.svg)](https://github.com/D-Modem)
+
 This repository keeps the firmware of vintage modems in one place. Some images are chip reads that we made. The other images come from public update files. Each folder has the images, the original update files where we have them, a README and SHA-256 checksums.
 
 We use these images to make the [D-Modem](https://github.com/D-Modem/D-Modem) soft modem interoperate with old modems, and to keep the firmware available for preservation.
+
+## The firmware
+
+Each row is a folder with its own README.
 
 <!-- index:start -->
 | Folder | Firmware | Source |
@@ -56,4 +62,24 @@ We use these images to make the [D-Modem](https://github.com/D-Modem/D-Modem) so
 | [zyxel/u-1496e-plus-6.13](zyxel/u-1496e-plus-6.13/) | ZyXEL U-1496E+, firmware 6.13 | public |
 <!-- index:end -->
 
-The layout, the checksum procedure and the steps to add a new dump are in [docs/collection.md](docs/collection.md). The rights in the files are in [NOTICE.md](NOTICE.md).
+## Documentation
+
+- [Collection](docs/collection.md): the layout, the checksum procedure and the steps to add a new dump
+- [Documentation style](docs/STYLE.md): the rules for Simplified Technical English
+
+## The D-Modem suite
+
+| Repository | What it is |
+| --- | --- |
+| [D-Modem](https://github.com/D-Modem/D-Modem) | The open V.92 softmodem: dmodemd, libdmodem and the Asterisk, FreeSWITCH and ARI modules |
+| [app](https://github.com/D-Modem/app) | The D-Modem app for Android and iOS: a dial-up modem on a SIP call |
+| [gui](https://github.com/D-Modem/gui) | The D-Modem desktop app for Windows, macOS, Linux and Haiku, with the modem built in |
+| [hardware](https://github.com/D-Modem/hardware) | pico-serial: RP2040 serial adapters and phone-line USB sticks |
+| [login](https://github.com/D-Modem/login) | dmodem-login: the login, menu and LDAP provider for dial-up callers |
+| [bbs](https://github.com/D-Modem/bbs) | A bulletin board for telnet, SSH, TN3270, TN5250 and modem callers |
+| [pbx](https://github.com/D-Modem/pbx) | D-PBX: a telephone system for modems, fax, dial-up providers and bulletin boards |
+| [brand](https://github.com/D-Modem/brand) | Logos, colours, type, the naming guide and the shared website theme |
+
+## Licence
+
+The firmware images belong to their makers and are not under a D-Modem licence. The photos are under CC BY 4.0. The scripts in `tools/` are under AGPL-3.0-only ([tools/COPYING](tools/COPYING)). [NOTICE.md](NOTICE.md) gives the details.

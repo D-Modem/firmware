@@ -1,0 +1,12 @@
+INHERIT: .site/mkdocs-base.yml
+# The firmware site, https://d-modem.github.io/firmware/: the README and docs/ with
+# the shared theme and workflow of brand (docs/sites.md of brand). The site is
+# built from a copy of docs/ (.site/docs), with the README as the home page.
+site_name: D-Modem firmware
+site_description: "Firmware of vintage modems, from chip reads and public update files, for preservation and D-Modem interoperability tests"
+site_url: https://d-modem.github.io/firmware/
+repo_url: https://github.com/D-Modem/firmware
+repo_name: D-Modem/firmware
+docs_dir: .site/docs
+extra:
+  repo: firmware
