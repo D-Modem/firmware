@@ -27,7 +27,7 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: |
           if [ "$EVENT" = pull_request ]; then
-            dirs=$(git diff --name-only "$BASE" HEAD | awk -F/ 'NF>=3 {print $1"/"$2}' | sort -u | while read -r d; do [ -d "$d" ] && echo "$d"; done | tr '\n' ' ')
+            dirs=$(git diff --name-only "$BASE" HEAD | awk -F/ 'NF>=3 && $1 !~ /^\./ {print $1"/"$2}' | sort -u | while read -r d; do [ -d "$d" ] && echo "$d"; done | tr '\n' ' ')
             tools=$(git diff --name-only "$BASE" HEAD | grep -c '^tools/' || true)
             if [ "$tools" -gt 0 ]; then dirs=""; echo "all=true" >> "$GITHUB_OUTPUT"; fi
           else
